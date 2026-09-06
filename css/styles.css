@@ -142,3 +142,10 @@ th, td {
   color: var(--main-color);
 }
 
+.cart-badge {
+  background-color: red;
+  position: relative;
+  
+
+}
+
