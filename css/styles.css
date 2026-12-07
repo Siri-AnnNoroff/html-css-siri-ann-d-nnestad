@@ -57,6 +57,14 @@ body {
   float: right;
 }
 
+.hamburger-nav, #menu-checkbox {
+    display: none;
+}
+
+#menu-checkbox:checked ~ .hamburger-nav {
+    display: block;
+}
+
 .hamburger-nav {
   position: fixed;
   background: var(--main-color);
@@ -140,12 +148,5 @@ th, td {
 .fa-brush {
   font-size: 5em;
   color: var(--main-color);
-}
-
-.cart-badge {
-  background-color: red;
-  position: relative;
-  
-
 }
 
