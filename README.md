@@ -40,7 +40,7 @@ There is nothing to install.
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/Siri-AnnNoroff/html-css-siri-ann-d-nnestad
+git clone https://github.com/Siri-AnnNoroff/html-css-siri-ann-d-nnestad.git
 ```
 
 2. Open the project folder:
