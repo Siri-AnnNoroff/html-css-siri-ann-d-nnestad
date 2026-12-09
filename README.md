@@ -22,7 +22,11 @@ Rainy Days is a frontend prototype of a jacket store. It covers the full shoppin
 
 ### Improvements made for Portfolio 1
 
-- @@@Siri-AnnNoroff
+For checkout page:
+
+- Added validation to the form
+- Added id's, autocomplete and correct types for input fields
+- Updated css to make the page look closer to the original Figma design (3-column setup and bigger CTAs)
 
 ## Built with
 
