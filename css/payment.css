@@ -1,22 +1,84 @@
-.payment-details__page {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+input, label {
+    display: block;
+    margin: 3px 0;
+}
+
+input {
+    border-radius: 5px;
+    border: solid 1px var(--main-color);
+    box-shadow: 0 0 2px 0 inset;
 }
 
 .quick-checkout {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
+    padding: 0 10px;
+}
+
+.payment-details__page {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 10px;
+}
+
+.payment-details__page h2 {
+    font-size: 1.2rem;
+}
+
+.payment-details__page h2.address-header {
+    font-size: 1.2rem;
+    font-weight: normal;
+}
+
+.payment-details__page form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.contact-info, .card-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 15px;
+}
+
+.card-info {
+    border: solid 1px var(--main-color);
+    border-radius: 5px;
+    padding: 15px;
+}
+
+.address-header, .back-link, .cta, .field-wide {
+    grid-column: 1 / -1;
+}
+
+.field input, .field-wide input {
+    width: 100%;
+    box-sizing: border-box;
+    height: 2rem;
+}
+
+.card-info .cta {
+    width: 100%;
+}
+
+.cta-purchase {
+  grid-column: span 2;
+  border: none;  
+  margin: auto;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background-color: var(--main-color);
+  color: var(--secondary-color);
+  font-size: 1rem;
+  padding: 10px 20px 10px 20px;
+  width: 100%;
 }
 
 h2 {
     font-size: 1rem;
-}
-
-input, label {
-    display: block;
-    margin: 5px;
 }
 
 .required {
@@ -56,12 +118,11 @@ input, label {
     border: solid 1px var(--main-color);
     text-align: left;
     padding: 30px;
-}
-
-.small-input {
-    max-width: 50%;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .cta {
-    margin-top: 20px;
+    margin-top: 10px;
+    padding: 15px;
 }

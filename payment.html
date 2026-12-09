@@ -61,46 +61,68 @@
         <a href="success-page.html" class="paypal">Buy with <i class="fa-brands fa-paypal"></i> <strong>PayPal</strong></a>
       </div>
       </div>
-        <section  class="payment-details__page">
-          <section>
-            <form class="personal-info">
-              <label for="name">First name <span class="required">*</label>
-              <input type="text" name="first-name" />
-              <label for="name">Last name <span class="required">*</label>
-              <input type="text" name="last-name" />
-              <label for="phone">Phone</label>
-              <input type="tel" name="phone">
-              <label for="email">Email<span class="required">*</label>
-              <input type="email" id="email" name="email" />
-            </form>
-              <span><strong>Address</strong></span>
-            <form class="address">
-              <label for="street-name">Street name<span class="required">*</label>
-              <input type="text" name="street-name" />
-              <label for="number" >House number<span class="required">*</label>
-              <input type="number" name="quantity" class="small-input">
-              <label for="number" >Postcode<span class="required">*</label>
-              <input type="number" name="quantity" class="small-input">
-              <label for="city">City<span class="required">*</label>
-              <input type="text" name="city" />
-            </form>
-          </section>
-      </div>
-            <section class="card-details">
+        <section class="payment-details__page">
+          <form action="success-page.html">
+            <div class="contact-info">
+              <div class="field">
+                <label for="first-name">First name <span class="required">*</span></label>
+                <input type="text" id="first-name" name="first-name" autocomplete="given-name" required/>
+              </div>
+              <div class="field">
+                <label for="last-name">Last name <span class="required">*</span></label>
+                <input type="text" id="last-name" name="last-name" autocomplete="family-name" required/>
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="mobile"/>
+              </div>
+              <div class="field">
+                <label for="email">Email<span class="required">*</span></label>  
+                <input type="email" id="email" name="email" required autocomplete="email"/>
+              </div>
+              <h2 class="address-header">Address</h2>
+            <div class="field">
+              <label for="street-name">Street name<span class="required">*</span></label>
+              <input type="text" id="street-name" name="street-name" required autocomplete="street-address"/>
+            </div>
+            <div class="field">  
+              <label for="house-number">House number<span class="required">*</span></label>
+              <input type="number" id="house-number" name="house-number" class="small-input"/>
+            </div>
+            <div class="field">
+              <label for="postcode" >Postcode<span class="required">*</span></label>
+              <input type="text" inputmode="numeric" id="postcode" name="postcode" required autocomplete="postal-code" />
+            </div>
+            <div class="field">
+              <label for="city">City<span class="required">*</span></label>
+              <input type="text" id="city" name="city" required autocomplete="address-level2"/>
+            </div>
+            <a href="cart.html" class="back-link"><i class="fa-solid fa-arrow-left"></i>Back to cart</a> 
+            </div>
+            <div class="card-details">
               <h2>Card details:</h2>
-                <form class="card-info">
-                  <label for="name">Cardholder name<span class="required">*</label>
-                  <input type="text" name="cardholder-name" />
-                  <label for="number">Card number<span class="required">*</label>   
-                  <input type="number" name="quantity">
-                  <label for="number">Expiry date<span class="required">*</label>
-                  <input type="number" name="quantity" class="small-input">
-                  <label for="number">Security code<span class="required">*</label>
-                  <input type="number" name="quantity" class="small-input">
-                  <a href="success-page.html" class="cta">Complete purchase</a>
-                </form>
-            </section>
-            <section>
+                <div class="card-info">
+                  <div class="field-wide">
+                    <label for="full-name">Cardholder name<span class="required">*</span></label>
+                    <input type="text" id="full-name" name="full-name" required autocomplete="cc-name"/>
+                  </div>
+                  <div class="field-wide">
+                    <label for="card-number">Card number<span class="required">*</span></label>   
+                    <input type="text" inputmode="numeric" id="card-number" name="card-number" required autocomplete="cc-number"/>
+                  </div>
+                  <div class="field">
+                    <label for="expiry-date">Expiry date<span class="required">*</span></label>
+                    <input type="number" id="expiry-date" name="expiry-date" required>
+                  </div>
+                  <div class="field">
+                    <label for="security-code">Security code<span class="required">*</span></label>
+                    <input type="number" id="security-code" name="security-code" required>
+                  </div>  
+                <button type="submit" class="cta-purchase">Complete purchase</button>
+                </div>
+            </div>
+          </form>
+            <section class="order-summary">
               <h2>Summary:</h2>
                 <table class="summary">
                   <tr>

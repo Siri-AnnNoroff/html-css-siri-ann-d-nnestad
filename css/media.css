@@ -200,55 +200,42 @@ video {
 
 /**payment details page**/
 
-.quick-checkout {
-    position: absolute;
-    display: flex;
-    align-items: flex-start;
-}
-
 .cta-payment {
-    display: flex;
     flex-direction: row;
 }
 
 .payment-details__page{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    justify-items: center;
-    font-size: 12px;
-    column-gap: 20px;
+    grid-template-columns: 3fr 1fr;
+    gap: 40px;
+    align-items: start;
+    margin-top: 30px;
+    padding: 0 20px;
+    font-size: 1rem;
+}
+
+.payment-details__page form {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
     margin-top: 40px;
 }
 
-.card-info {
-    display: flex;
-    flex-direction: column;
-    max-width: 200px;
-    border: solid 1px var(--main-color);
-    padding: 10px;
-    border-radius: 5px;
-    margin-top: 30px;
+.contact-info {
+    flex: 1.5;
 }
 
-.summary {
-    border: solid, 1px var(--main-color);
-    border-radius: 5px;
+.card-details {
+    flex: 1;
 }
 
-input {
-    border-radius: 5px;
-    border: solid 1px;
-    box-shadow:  0px 0px 2px 0px inset;
-    width: 130px;
+.card-details h2, .order-summary h2 {
+    margin-top: 0;
 }
 
-.card-details, .personal-info {
-    margin-top: 100px;
+.order-summary {
+    margin-top: 40px;
 }
- .personal-info {
-    display: grid;
-grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
- }
 
 /**success page**/
 
@@ -274,10 +261,13 @@ grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
     margin-top: 13rem;
 }
 
-h1, h2 {
+h1 {
     font-size: 2rem;
 }
 
+.cta-payment a {
+    width: 10rem;
+}
 
 .moved-text {
     margin-left: 15%;
