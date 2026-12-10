@@ -3,17 +3,17 @@
 
 @font-face {
   font-family: "Jaldi-regular";
-src: url("/fonts/Jaldi-Regular.ttf") format("truetype");
+src: url("../fonts/Jaldi-Regular.ttf") format("truetype");
 }
 
 @font-face {
   font-family: "notable-regular";
-  src: url("/fonts/notable-regular.ttf") format("truetype");
+  src: url("../fonts/notable-regular.ttf") format("truetype");
 } 
 
 @font-face {
   font-family: "OrelegaOne-regular";
-  src: url("/fonts/OrelegaOne-Regular.ttf") format("truetype");
+  src: url("../fonts/OrelegaOne-Regular.ttf") format("truetype");
 }
 
 html, body {

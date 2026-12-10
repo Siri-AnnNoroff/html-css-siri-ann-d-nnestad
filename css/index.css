@@ -57,7 +57,7 @@ h1, h2 {
     margin-left: 15%;
 }
 
-.mood-large, .welcome-large {
+.mood-large, .welcome-large, .nav-large, .footer-large {
     display: none;
 }
  

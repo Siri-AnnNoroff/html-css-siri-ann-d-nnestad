@@ -3,150 +3,283 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Pay for your purchase with Rainy Days"/>
+    <meta name="description" content="Pay for your purchase with Rainy Days" />
     <title>Rainy Days | Payment</title>
     <link href="css/styles.css" rel="stylesheet" />
     <link href="css/payment.css" rel="stylesheet" />
     <link href="css/media.css" rel="stylesheet" />
-    <script src="https://kit.fontawesome.com/10e9cc59c4.js" crossorigin="anonymous"></script>
+    <script
+      src="https://kit.fontawesome.com/10e9cc59c4.js"
+      crossorigin="anonymous"
+    ></script>
   </head>
   <body>
     <header class="main-header">
       <a href="index.html">
-        <img src="images/RainyDays_Logo.png"  class="logo" alt="Rainy Days logo"/></a>
+        <img src="images/RainyDays_Logo.png" class="logo" alt="Rainy Days logo"
+      /></a>
     </header>
     <header class="second-header">
       <input type="checkbox" id="menu-checkbox" />
-      <label for="menu-checkbox" class="hamburger-icon"><i class="fas fa-bars"></i></label>
+      <label
+        for="menu-checkbox"
+        class="hamburger-icon"
+        aria-label="hamburger menu"
+        ><i class="fas fa-bars"></i
+      ></label>
       <nav class="hamburger-nav">
-          <button class="close">X</button>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="under-construction.html">Help</a></li>
-          <li><a href="under-construction.html">Contact us</a></li>
-          <li><a href="under-construction.html">About us</a></li>
-          <div class="hamburger-nav__icons">
-            <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram" aria-label="Instagram"></i></a>
-            <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f" aria-label="Facebook"></i></a>
-          </div>
+        <button class="close">X</button>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="under-construction.html">Help</a></li>
+        <li><a href="under-construction.html">Contact us</a></li>
+        <li><a href="under-construction.html">About us</a></li>
+        <div class="hamburger-nav__icons">
+          <a href="https://www.instagram.com/"
+            ><i class="fa-brands fa-instagram" aria-label="Instagram"></i
+          ></a>
+          <a href="https://www.facebook.com/"
+            ><i class="fa-brands fa-facebook-f" aria-label="Facebook"></i
+          ></a>
+        </div>
       </nav>
-        <div>
-         <span>View our all-weather jackets on<a href="jackets.html" class="sale-cta"><strong>sale</strong></a></span>
-        </div>
-        <div class="costumer-icons">
-          <a href="under-construction.html"><i class="fa-regular fa-user" aria-label="log in"></i></a>
-          <a href="cart.html"><i class="fa-solid fa-cart-shopping" aria-label="cart"></i></a>
-        </div>
+      <div>
+        <span
+          >View our all-weather jackets on<a
+            href="jackets.html"
+            class="sale-cta"
+            ><strong>sale</strong></a
+          ></span
+        >
+      </div>
+      <div class="custumer-icons">
+        <a href="under-construction.html"
+          ><i class="fa-regular fa-user" aria-label="log in"></i
+        ></a>
+        <a href="cart.html"
+          ><i class="fa-solid fa-cart-shopping" aria-label="cart"></i
+        ></a>
+      </div>
     </header>
     <header class="nav-large">
-      <div>  
-        <nav>
+      <nav>
+        <div>
           <ul>
             <li><a href="jackets.html">Womens</a></li>
             <li><a href="jackets.html">Mens</a></li>
             <li><a href="jackets.html">Sale</a></li>
-      </div>  
-      <div class="nav-large__icons">
-        <a href="under-construction.html"><i class="fa-regular fa-user" aria-label="log in"></i></a>
-        <a href="cart.html"><i class="fa-solid fa-cart-shopping" aria-label="cart"></i></a>
-      </div>
           </ul>
-        </nav>
+        </div>
+        <div class="nav-large__icons">
+          <a href="under-construction.html"
+            ><i class="fa-regular fa-user" aria-label="log in"></i
+          ></a>
+          <a href="cart.html"
+            ><i class="fa-solid fa-cart-shopping" aria-label="cart"></i
+          ></a>
+        </div>
+      </nav>
     </header>
     <main>
       <div class="quick-checkout">
         <h1>Quick checkout:</h1>
-      <div class="cta-payment">
-        <a href="success-page.html" class="apple">Pay with<i class="fa-brands fa-apple-pay" aria-label="Apple Pay"></i></a>
-        <a href="success-page.html" class="google"><i class="fa-brands fa-google-pay" aria-label="Google Pay"></i></a>
-        <a href="success-page.html" class="paypal">Buy with <i class="fa-brands fa-paypal"></i> <strong>PayPal</strong></a>
+        <div class="cta-payment">
+          <a href="success-page.html" class="apple"
+            >Pay with<i
+              class="fa-brands fa-apple-pay"
+              aria-label="Apple Pay"
+            ></i
+          ></a>
+          <a href="success-page.html" class="google"
+            ><i class="fa-brands fa-google-pay" aria-label="Google Pay"></i
+          ></a>
+          <a href="success-page.html" class="paypal"
+            >Buy with <i class="fa-brands fa-paypal"></i>
+            <strong>PayPal</strong></a
+          >
+        </div>
       </div>
-      </div>
-        <section class="payment-details__page">
-          <form action="success-page.html">
-            <div class="contact-info">
-              <div class="field">
-                <label for="first-name">First name <span class="required">*</span></label>
-                <input type="text" id="first-name" name="first-name" autocomplete="given-name" required/>
-              </div>
-              <div class="field">
-                <label for="last-name">Last name <span class="required">*</span></label>
-                <input type="text" id="last-name" name="last-name" autocomplete="family-name" required/>
-              </div>
-              <div class="field">
-                <label for="phone">Phone</label>
-                <input type="tel" id="phone" name="phone" autocomplete="mobile"/>
-              </div>
-              <div class="field">
-                <label for="email">Email<span class="required">*</span></label>  
-                <input type="email" id="email" name="email" required autocomplete="email"/>
-              </div>
-              <h2 class="address-header">Address</h2>
+      <section class="payment-details__page">
+        <form action="success-page.html">
+          <div class="contact-info">
             <div class="field">
-              <label for="street-name">Street name<span class="required">*</span></label>
-              <input type="text" id="street-name" name="street-name" required autocomplete="street-address"/>
-            </div>
-            <div class="field">  
-              <label for="house-number">House number<span class="required">*</span></label>
-              <input type="number" id="house-number" name="house-number" class="small-input"/>
+              <label for="first-name"
+                >First name <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="first-name"
+                name="first-name"
+                autocomplete="given-name"
+                required
+              />
             </div>
             <div class="field">
-              <label for="postcode" >Postcode<span class="required">*</span></label>
-              <input type="text" inputmode="numeric" id="postcode" name="postcode" required autocomplete="postal-code" />
+              <label for="last-name"
+                >Last name <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="last-name"
+                name="last-name"
+                autocomplete="family-name"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="mobile" />
+            </div>
+            <div class="field">
+              <label for="email">Email<span class="required">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                autocomplete="email"
+              />
+            </div>
+            <h2 class="address-header">Address</h2>
+            <div class="field">
+              <label for="street-name"
+                >Street name<span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="street-name"
+                name="street-name"
+                required
+                autocomplete="street-address"
+              />
+            </div>
+            <div class="field">
+              <label for="house-number"
+                >House number<span class="required">*</span></label
+              >
+              <input
+                type="number"
+                id="house-number"
+                name="house-number"
+                class="small-input"
+              />
+            </div>
+            <div class="field">
+              <label for="postcode"
+                >Postcode<span class="required">*</span></label
+              >
+              <input
+                type="text"
+                inputmode="numeric"
+                id="postcode"
+                name="postcode"
+                required
+                autocomplete="postal-code"
+              />
             </div>
             <div class="field">
               <label for="city">City<span class="required">*</span></label>
-              <input type="text" id="city" name="city" required autocomplete="address-level2"/>
+              <input
+                type="text"
+                id="city"
+                name="city"
+                required
+                autocomplete="address-level2"
+              />
             </div>
-            <a href="cart.html" class="back-link"><i class="fa-solid fa-arrow-left"></i>Back to cart</a> 
+            <a href="cart.html" class="back-link"
+              ><i class="fa-solid fa-arrow-left"></i>Back to cart</a
+            >
+          </div>
+          <div class="card-details">
+            <h2>Card details:</h2>
+            <div class="card-info">
+              <div class="field-wide">
+                <label for="full-name"
+                  >Cardholder name<span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="full-name"
+                  name="full-name"
+                  required
+                  autocomplete="cc-name"
+                />
+              </div>
+              <div class="field-wide">
+                <label for="card-number"
+                  >Card number<span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  inputmode="numeric"
+                  id="card-number"
+                  name="card-number"
+                  required
+                  autocomplete="cc-number"
+                />
+              </div>
+              <div class="field">
+                <label for="expiry-date"
+                  >Expiry date<span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  inputmode="numeric"
+                  id="expiry-date"
+                  name="expiry-date"
+                  autocomplete="cc-exp"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="security-code"
+                  >Security code<span class="required">*</span></label
+                >
+                <input
+                  type="number"
+                  id="security-code"
+                  name="security-code"
+                  autocomplete="cc-csc"
+                  required
+                />
+              </div>
+              <button type="submit" class="cta-purchase">
+                Complete purchase
+              </button>
             </div>
-            <div class="card-details">
-              <h2>Card details:</h2>
-                <div class="card-info">
-                  <div class="field-wide">
-                    <label for="full-name">Cardholder name<span class="required">*</span></label>
-                    <input type="text" id="full-name" name="full-name" required autocomplete="cc-name"/>
-                  </div>
-                  <div class="field-wide">
-                    <label for="card-number">Card number<span class="required">*</span></label>   
-                    <input type="text" inputmode="numeric" id="card-number" name="card-number" required autocomplete="cc-number"/>
-                  </div>
-                  <div class="field">
-                    <label for="expiry-date">Expiry date<span class="required">*</span></label>
-                    <input type="number" id="expiry-date" name="expiry-date" required>
-                  </div>
-                  <div class="field">
-                    <label for="security-code">Security code<span class="required">*</span></label>
-                    <input type="number" id="security-code" name="security-code" required>
-                  </div>  
-                <button type="submit" class="cta-purchase">Complete purchase</button>
-                </div>
-            </div>
-          </form>
-            <section class="order-summary">
-              <h2>Summary:</h2>
-                <table class="summary">
-                  <tr>
-                    <td>Jacket Three:</td>
-                    <td>$120</td>
-                  </tr>
-                  <tr>
-                    <td>Shipping:</td>
-                    <td>FREE</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Total:</strong></td>
-                    <td><strong>$120</strong></td>
-                  </tr>
-                </table>
-           </section>
+          </div>
+        </form>
+        <section class="order-summary">
+          <h2>Summary:</h2>
+          <table class="summary">
+            <tr>
+              <td>Jacket Three:</td>
+              <td>$120</td>
+            </tr>
+            <tr>
+              <td>Shipping:</td>
+              <td>FREE</td>
+            </tr>
+            <tr>
+              <td><strong>Total:</strong></td>
+              <td><strong>$120</strong></td>
+            </tr>
+          </table>
         </section>
-     </main>
-     <footer class="footer-small">
+      </section>
+    </main>
+    <footer class="footer-small">
       <nav>
         <ul class="footer-small__icons">
-          <a href="jackets.html"><i class="fa-solid fa-star"></a></i>
-          <a href="jackets.html"> <i class="fa-regular fa-star"></a></i>
-          <a href="jackets.html"><i class="fa-regular fa-star"></a></i>
+          <li>
+            <a href="jackets.html"><i class="fa-solid fa-star"></i></a>
+          </li>
+          <li>
+            <a href="jackets.html"><i class="fa-solid fa-star"></i></a>
+          </li>
+          <li>
+            <a href="jackets.html"><i class="fa-solid fa-star"></i></a>
+          </li>
         </ul>
         <ul class="footer-small__text">
           <li><a href="jackets.html">Womens</a></li>
@@ -154,21 +287,25 @@
           <li><a href="jackets.html">Sale</a></li>
         </ul>
       </nav>
-     </footer>
-     <footer class="footer-large">
-      <div>  
-        <nav>
+    </footer>
+    <footer class="footer-large">
+      <nav>
+        <div>
           <ul>
             <li><a href="under-construction.html">Help</a></li>
             <li><a href="under-construction.html">Contact</a></li>
             <li><a href="under-construction.html">About us</a></li>
-      </div>  
-      <div class="footer-large__icons">
-        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f" aria-label="Facebook"></i></a>
-        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram" aria-label="Instagram"></i></a>
-      </div>
           </ul>
-        </nav>
-      </footer>
+        </div>
+        <div class="footer-large__icons">
+          <a href="https://www.facebook.com/"
+            ><i class="fa-brands fa-facebook-f" aria-label="Facebook"></i
+          ></a>
+          <a href="https://www.instagram.com/"
+            ><i class="fa-brands fa-instagram" aria-label="Instagram"></i
+          ></a>
+        </div>
+      </nav>
+    </footer>
   </body>
 </html>

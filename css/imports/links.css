@@ -40,7 +40,7 @@ a {
   grid-template-columns: 1fr 1fr 1fr;  
 }
 
-.hamburger-nav a, .costumer-icons a {
+.hamburger-nav a, .custumer-icons a {
   color: var(--secondary-color);
   text-decoration: none;
 }

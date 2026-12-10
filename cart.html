@@ -3,75 +3,114 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="View what you have in your cart at Rainy Days"/>
+    <meta
+      name="description"
+      content="View what you have in your cart at Rainy Days"
+    />
     <title>Rainy Days | Cart</title>
     <link href="css/styles.css" rel="stylesheet" />
     <link href="css/cart.css" rel="stylesheet" />
     <link href="css/media.css" rel="stylesheet" />
-    <script src="https://kit.fontawesome.com/10e9cc59c4.js"crossorigin="anonymous"></script>
+    <script
+      src="https://kit.fontawesome.com/10e9cc59c4.js"
+      crossorigin="anonymous"
+    ></script>
   </head>
   <body>
     <header class="main-header">
-      <a href="index.html"><img src="images/RainyDays_Logo.png" class="logo" alt="Rainy Days logo"/></a>
+      <a href="index.html"
+        ><img
+          src="images/RainyDays_Logo.png"
+          class="logo"
+          alt="Rainy Days logo"
+      /></a>
     </header>
     <header class="second-header">
       <input type="checkbox" id="menu-checkbox" />
-      <label for="menu-checkbox" class="hamburger-icon"><i class="fas fa-bars"></i></label>
+      <label
+        for="menu-checkbox"
+        class="hamburger-icon"
+        aria-label="hamburger menu"
+        ><i class="fas fa-bars"></i
+      ></label>
       <nav class="hamburger-nav">
         <button class="close">X</button>
         <li><a href="index.html">Home</a></li>
         <li><a href="under-construction.html">Help</a></li>
         <li><a href="under-construction.html">Contact us</a></li>
         <li><a href="under-construction.html">About us</a></li>
-          <div class="hamburger-nav__icons">
-            <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram" aria-label="Instagram"></i></a>
-            <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f" aria-label="Facebook"></i></a>
-          </div>
+        <div class="hamburger-nav__icons">
+          <a href="https://www.instagram.com/"
+            ><i class="fa-brands fa-instagram" aria-label="Instagram"></i
+          ></a>
+          <a href="https://www.facebook.com/"
+            ><i class="fa-brands fa-facebook-f" aria-label="Facebook"></i
+          ></a>
+        </div>
       </nav>
       <div>
-        <span>View our all-weather jackets on<a href="jackets.html" class="sale-cta"><strong>sale</strong></a></span>
+        <span
+          >View our all-weather jackets on<a
+            href="jackets.html"
+            class="sale-cta"
+            ><strong>sale</strong></a
+          ></span
+        >
       </div>
-      <div class="costumer-icons">
-        <a href="under-construction.html"><i class="fa-regular fa-user" aria-label="log in"></i></a>
-        <a href="cart.html"><i class="fa-solid fa-cart-shopping" aria-label="cart"></i></a>
+      <div class="custumer-icons">
+        <a href="under-construction.html"
+          ><i class="fa-regular fa-user" aria-label="log in"></i
+        ></a>
+        <a href="cart.html"
+          ><i class="fa-solid fa-cart-shopping" aria-label="cart"></i
+        ></a>
       </div>
     </header>
     <header class="nav-large">
-      <div>  
-        <nav>
-            <ul>
-              <li><a href="jackets.html">Womens</a></li>
-              <li><a href="jackets.html">Mens</a></li>
-              <li><a href="jackets.html">Sale</a></li>
-      </div>  
-      <div class="nav-large__icons">
-        <a href="under-construction.html"><i class="fa-regular fa-user" aria-label="log in"></i></a>
-        <a href="cart.html"><i class="fa-solid fa-cart-shopping" aria-label="cart"></i></a>
-      </div>
-            </ul>
-          </nav>
+      <nav>
+        <div>
+          <ul>
+            <li><a href="jackets.html">Womens</a></li>
+            <li><a href="jackets.html">Mens</a></li>
+            <li><a href="jackets.html">Sale</a></li>
+          </ul>
+        </div>
+        <div class="nav-large__icons">
+          <a href="under-construction.html"
+            ><i class="fa-regular fa-user" aria-label="log in"></i
+          ></a>
+          <a href="cart.html"
+            ><i class="fa-solid fa-cart-shopping" aria-label="cart"></i
+          ></a>
+        </div>
+      </nav>
     </header>
-  <main class="cart-page">
-    <section>
-       <h1>Your items:</h1>
+    <main class="cart-page">
+      <section>
+        <h1>Your items:</h1>
         <div class="your-items">
-         <div class="cart-img"><img src="images/jacket-three.jpg"></div>
+          <div class="cart-img">
+            <img
+              src="images/jacket-three.jpg"
+              alt="image of a red jacket with black details"
+            />
+          </div>
           <div class="items-text">
             <p>Jacket Three</p>
             <p>$120</p>
             <p>Quantity:</p>
-        <div class="buttons">
-          <button>1</button>
-          <button>+</button>
-          <i class="fa-regular fa-trash-can"></i>
-        </div>
+            <div class="buttons">
+              <button>1</button>
+              <button>+</button>
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
           </div>
         </div>
-    </section>
-    <section>
-      <h2>Your cart:</h2>
+      </section>
+      <section>
+        <h2>Your cart:</h2>
         <div class="your-cart">
-         <table>
+          <table>
             <tr>
               <td>Jacket Three:</td>
               <td>$120</td>
@@ -85,19 +124,25 @@
               <td><strong>$120</strong></td>
             </tr>
           </table>
-            <a class="cta" href="payment.html">Go to payment</a>
+          <a class="cta" href="payment.html">Go to payment</a>
         </div>
-    </section>
-    <section class="cta-cart">
+      </section>
+      <section class="cta-cart">
         <a href="jackets.html" class="cta">Keep shopping</a>
-    </section>    
-  </main>
+      </section>
+    </main>
     <footer class="footer-small">
       <nav>
         <ul class="footer-small__icons">
-          <a href="jackets.html"><i class="fa-solid fa-star"></a></i>
-          <a href="jackets.html"> <i class="fa-regular fa-star"></a></i>
-          <a href="jackets.html"><i class="fa-regular fa-star"></a></i>
+          <li>
+            <a href="jackets.html"><i class="fa-solid fa-star"></i></a>
+          </li>
+          <li>
+            <a href="jackets.html"><i class="fa-solid fa-star"></i></a>
+          </li>
+          <li>
+            <a href="jackets.html"><i class="fa-solid fa-star"></i></a>
+          </li>
         </ul>
         <ul class="footer-small__text">
           <li><a href="jackets.html">Womens</a></li>
@@ -107,19 +152,23 @@
       </nav>
     </footer>
     <footer class="footer-large">
-      <div>  
-        <nav>
+      <nav>
+        <div>
           <ul>
             <li><a href="under-construction.html">Help</a></li>
-           <li><a href="under-construction.html">Contact</a></li>
-           <li><a href="under-construction.html">About us</a></li>
-      </div>  
-      <div class="footer-large__icons">
-        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f" aria-label="Facebook"></i></a>
-        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram" aria-label="Instagram"></i></a>
-      </div>
+            <li><a href="under-construction.html">Contact</a></li>
+            <li><a href="under-construction.html">About us</a></li>
           </ul>
-        </nav>
-      </footer>
-    </body>
+        </div>
+        <div class="footer-large__icons">
+          <a href="https://www.facebook.com/"
+            ><i class="fa-brands fa-facebook-f" aria-label="Facebook"></i
+          ></a>
+          <a href="https://www.instagram.com/"
+            ><i class="fa-brands fa-instagram" aria-label="Instagram"></i
+          ></a>
+        </div>
+      </nav>
+    </footer>
+  </body>
 </html>
