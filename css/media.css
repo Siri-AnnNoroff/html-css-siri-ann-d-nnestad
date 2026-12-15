@@ -40,6 +40,14 @@
     box-sizing: border-box;
 }
 
+.footer-large nav, .nav-large nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+
 .nav-large li:hover, .footer-large li:hover {
     font-weight: bold;
 }
@@ -131,16 +139,16 @@ video {
     grid-template-columns: 1fr 1fr 1fr 1fr;
 }
 
-/**jacket specific**/
+/**jacket spesific**/
 
-.jacket-specific__page {
+.jacket-spesific__page {
     display: grid;
     grid-template-columns: 1fr 2fr;
     grid-template-rows: 1fr 1fr 1fr;
     padding-left: 30px;
 }
 
-.jacket-specific__page img {
+.jacket-spesific__page img {
     max-width: 80%;
     border: solid 1px var(--main-color);
     padding: 10px;
